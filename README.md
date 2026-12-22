@@ -2,10 +2,10 @@
 
 A drawing app for pen tablets and tablet PCs with Windows 10 or 11.
 
-**[Get the newest version](https://github.com/Abnorma1End/surface-prog-downloads/releases/latest)**
+**Newest version: 0.10**
 
-- `SurfaceSketch-arm64.zip` is for ARM computers, such as a Surface Pro 11 with Snapdragon.
-- `SurfaceSketch-x64.zip` is for computers with an Intel or AMD processor.
+- [Download for ARM computers](https://raw.githubusercontent.com/Abnorma1End/surface-prog-downloads/main/0.10/SurfaceSketch-arm64.zip), such as a Surface Pro 11 with Snapdragon.
+- [Download for Intel and AMD computers](https://raw.githubusercontent.com/Abnorma1End/surface-prog-downloads/main/0.10/SurfaceSketch-x64.zip) (64-bit).
 
 Unzip it into a folder of your own, such as Documents, and start `SurfaceSketch.exe`. Windows may warn about an unknown app the first time.
 

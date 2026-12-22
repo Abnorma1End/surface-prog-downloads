@@ -1,0 +1,15 @@
+{
+ "version": "0.10.0",
+ "files": {
+  "arm64": {
+   "url": "https://raw.githubusercontent.com/Abnorma1End/surface-prog-downloads/main/0.10/SurfaceSketch-arm64.zip",
+   "size": 36114401,
+   "sha256": "f028ff799cd4470befa1c54ad9da4db54f3619849b224ae7043d853a5672eab6"
+  },
+  "x64": {
+   "url": "https://raw.githubusercontent.com/Abnorma1End/surface-prog-downloads/main/0.10/SurfaceSketch-x64.zip",
+   "size": 37423267,
+   "sha256": "f9a82f7aaecc3b105a953c06f31a3eac485368a9656f8587bcd545606b714a41"
+  }
+ }
+}
