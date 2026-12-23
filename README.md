@@ -4,10 +4,10 @@ Union Paint was called Surface Sketch until version 0.10.
 
 A drawing app for pen tablets and tablet PCs with Windows 10 or 11.
 
-**Newest version: 0.18**
+**Newest version: 0.19**
 
-- [Download for ARM computers](https://raw.githubusercontent.com/Abnorma1End/surface-prog-downloads/main/0.18/UnionPaint-arm64.zip), such as a Surface Pro 11 with Snapdragon.
-- [Download for Intel and AMD computers](https://raw.githubusercontent.com/Abnorma1End/surface-prog-downloads/main/0.18/UnionPaint-x64.zip) (64-bit).
+- [Download for ARM computers](https://raw.githubusercontent.com/Abnorma1End/surface-prog-downloads/main/0.19/UnionPaint-arm64.zip), such as a Surface Pro 11 with Snapdragon.
+- [Download for Intel and AMD computers](https://raw.githubusercontent.com/Abnorma1End/surface-prog-downloads/main/0.19/UnionPaint-x64.zip) (64-bit).
 
 Unzip it into a folder of your own, such as Documents, and start `UnionPaint.exe`. Windows may warn about an unknown app the first time.
 
