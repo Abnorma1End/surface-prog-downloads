@@ -1,15 +1,15 @@
 {
- "version": "0.31.0",
+ "version": "0.32.0",
  "files": {
   "arm64": {
-   "url": "https://raw.githubusercontent.com/Abnorma1End/surface-prog-downloads/main/0.31/UnionPaint-arm64.zip",
-   "size": 38530624,
-   "sha256": "65834963a4fbb04c2cb9af1affb2a2e229f0a2113a9bd25805b78ecd4903902e"
+   "url": "https://raw.githubusercontent.com/Abnorma1End/surface-prog-downloads/main/0.32/UnionPaint-arm64.zip",
+   "size": 38596789,
+   "sha256": "4e7e470eda0e73bdbf367b0a07ea7289dee23081e68e91c4ae671bef09b93c9c"
   },
   "x64": {
-   "url": "https://raw.githubusercontent.com/Abnorma1End/surface-prog-downloads/main/0.31/UnionPaint-x64.zip",
-   "size": 39854456,
-   "sha256": "dbdbd79e2e662c6442b1861a2739c98b7fb56fa8cc55209e29aa2e270bf9f9a4"
+   "url": "https://raw.githubusercontent.com/Abnorma1End/surface-prog-downloads/main/0.32/UnionPaint-x64.zip",
+   "size": 39906430,
+   "sha256": "78a2638ed3ad9a850e0efafac41acc45e8ddabf38e1dfccaa1d8135d51e2f699"
   }
  }
 }
